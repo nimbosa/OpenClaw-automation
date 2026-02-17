@@ -1,0 +1,10 @@
+{
+  "gateway": {
+    "host": "localhost",
+    "port": 9000
+  },
+  "agents": [],
+  "whatsapp_allowlist": [
+    "+14159419166"
+  ]
+}

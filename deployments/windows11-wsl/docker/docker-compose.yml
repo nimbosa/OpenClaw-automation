@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  openclaw-agent:
+    build: .
+    container_name: openclaw-agent
+    volumes:
+      - ./data:/data
+    environment:
+      - AGENT_ID=default

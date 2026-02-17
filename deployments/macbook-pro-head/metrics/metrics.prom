@@ -1,0 +1,4 @@
+# Prometheus metrics for OpenClaw head.
+
+openclaw_uptime_seconds 0
+openclaw_commands_total 0
